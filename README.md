@@ -1,5 +1,7 @@
 # Noise Reduction for Cellular Recognition
 
+**English** · [简体中文](README.zh.md)
+
 Deep-learning denoising of fluorescence microscopy images to improve automated cell counting. A self-supervised **Noise2Void** model cleans the image without needing clean ground truth, then **StarDist** segments and counts the nuclei.
 
 ## Pipeline
